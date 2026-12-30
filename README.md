@@ -114,23 +114,23 @@ The benchmarks run on every push to `master`, once per JVM, and the
 
 | Benchmark | Temurin 25 | Zulu 25 | Corretto 25 | GraalVM 25 | Oracle 25 | Semeru 25 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `collectors` | 859.041 | 836.939 | 1397.961 | 799.920 | 1148.943 | 1170.086 |
-| `concurrent` | 257.273 | 138.833 | 224.380 | 166.232 | 276.845 | 287.713 |
-| `fanout` | 44.211 | 44.966 | 81.668 | 27.624 | 61.157 | 146.897 |
-| `fold` | 98.946 | 85.204 | 178.064 | 106.265 | 129.213 | 440.060 |
-| `fusable` | 78.673 | 111.503 | 137.509 | 88.052 | 109.525 | 75.191 |
-| `gatherers` | 52.880 | 46.794 | 90.744 | 53.783 | 73.779 | 193.780 |
-| `materialize` | 85.193 | 78.360 | 146.778 | 69.324 | 126.225 | 205.692 |
-| `ordered` | 57.265 | 48.759 | 98.304 | 24.091 | 74.576 | 91.093 |
+| `collectors` | 1165.249 | 1140.397 | 1166.150 | 1056.418 | 1196.782 | 932.939 |
+| `concurrent` | 278.611 | 206.621 | 275.034 | 270.144 | 198.772 | 240.512 |
+| `fanout` | 62.252 | 80.191 | 66.557 | 31.505 | 84.203 | 100.980 |
+| `fold` | 130.690 | 160.680 | 130.511 | 121.013 | 168.024 | 339.177 |
+| `fusable` | 104.054 | 106.547 | 120.899 | 107.976 | 107.770 | 46.636 |
+| `gatherers` | 75.549 | 86.687 | 72.449 | 72.820 | 89.238 | 142.295 |
+| `materialize` | 105.504 | 146.607 | 123.876 | 86.096 | 146.672 | 162.537 |
+| `ordered` | 76.151 | 84.676 | 76.324 | 27.141 | 89.714 | 67.454 |
 | `overhead` | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
-| `sources` | 109.789 | 95.269 | 170.520 | 116.640 | 144.793 | 225.768 |
-| `stateful` | 17.444 | 15.679 | 77.299 | 55.509 | 22.157 | 79.899 |
-| `stateless` | 47.676 | 40.981 | 86.730 | 67.290 | 61.965 | 143.298 |
-| `text` | 5.770 | 5.113 | 10.443 | 12.193 | 7.300 | 17.344 |
+| `sources` | 149.302 | 155.608 | 142.591 | 147.865 | 157.142 | 160.794 |
+| `stateful` | 22.682 | 69.353 | 22.500 | 24.769 | 69.559 | 68.057 |
+| `stateless` | 63.020 | 77.797 | 63.396 | 68.890 | 81.740 | 110.004 |
+| `text` | 7.728 | 9.780 | 7.439 | 10.591 | 10.114 | 13.455 |
 
 All scores are in milliseconds per operation (ms/op); lower is better.
 The results were calculated in [this GHA job][benchmark-gha]
-on 2026-11-18 at 10:58.
+on 2026-12-30 at 05:18.
 Each JVM ran on its own GitHub-hosted Linux runner,
 so the scores across columns are indicative, not strictly comparable.
 <!-- benchmark_end -->
@@ -145,6 +145,6 @@ so the scores across columns are indicative, not strictly comparable.
 [mapmulti]: https://github.com/Nikolas-Charalambidis/java-16-mapmulti-benchmark
 [rosales2023]: https://arxiv.org/abs/2302.10006
 [softwaremill]: https://softwaremill.com/benchmarking-java-streams/
-[benchmark-gha]: https://github.com/objectionary/sabj25/actions/runs/44285948191
+[benchmark-gha]: https://github.com/objectionary/sabj25/actions/runs/52679726786
 [jmh]: https://github.com/openjdk/jmh
 [Stream API]: https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/stream/package-summary.html
